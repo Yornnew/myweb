@@ -55,6 +55,15 @@
                 class="w-full py-2 bg-blue-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition duration-200">
                 {{ $t('submit') }}
             </button>
+
+            <RouterLink to="/upload">
+
+                <button class=" w-full py-2 bg-green-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition
+                    duration-200">
+                    Upload File
+                </button>
+            </RouterLink>
+
         </Form>
     </div>
 </template>
